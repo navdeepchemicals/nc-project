@@ -1,0 +1,44 @@
+.team-card {
+  width: 270px;
+  height: 436px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-card-image {
+  margin: 20px 6px 20px 6px;
+}
+
+.team-card-name {
+  margin-left: 41px;
+  color: var(--text-color);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 38px;
+}
+
+.team-card-role {
+  margin-left: 41px;
+  margin-top: 4px;
+  color: var(--blue-color);
+  font-size: 16px;
+  line-height: 28px;
+}
+
+@media (max-width: 768px) {
+  .team-card {
+    height: auto;
+    padding-bottom: 20px;
+  }
+
+  .team-card-name {
+    margin-left: 20px;
+    font-size: 20px;
+    line-height: 23px;
+  }
+
+  .team-card-role {
+    margin-left: 20px;
+  }
+}

@@ -1,0 +1,54 @@
+.mission-card {
+  width: 475px;
+  height: 148px;
+  border-bottom: 1px solid rgba(196, 196, 196, 0.4);
+  display: flex;
+  gap: 20px;
+}
+
+.mission-card.disable-border {
+  border: none;
+}
+.mission-card-icon{
+  margin-top: 8px;
+}
+.mission-card-data {
+  width: 348px;
+  display: flex;
+  flex-direction: column;
+}
+
+.mission-card-data-title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 38px;
+  color: var(--grey-color);
+  margin-bottom: 8px;
+}
+
+.mission-card-data-content {
+  width: 120%;
+  color: var(--grey-color);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media (max-width: 768px) {
+  .mission-card {
+    width: calc(100vw - 32px);
+    height: max-content;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+  }
+
+  .mission-card-data-title {
+    font-size: 20px;
+    line-height: 23px;
+  }
+
+  .mission-card-data-content {
+    width: 100%;
+    font-size: 16px;
+    line-height: 20px;
+  }
+}

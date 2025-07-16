@@ -1,0 +1,20 @@
+.home-hero-section {
+  width: 100%;
+
+  /* height: calc(100vh - 95px); */
+  /* display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden; */
+}
+
+
+@media (max-width: 768px) {
+  .home-hero-section {
+    height: 60vh;
+  }
+
+  .hero-section-carousal-image {
+    height: 60vh;
+  }
+}

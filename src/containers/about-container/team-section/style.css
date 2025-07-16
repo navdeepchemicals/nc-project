@@ -1,0 +1,128 @@
+.about-team-section {
+      background-color: var(--background-color);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-bottom: 60px;
+    }
+
+    .about-team-title {
+      margin-top: 20px;
+      color: var(--text-color);
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 50px;
+      text-align: center;
+    }
+
+    .about-team-paragraph {
+      padding: 0 100px;
+      color: var(--text-color);
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 28px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    .about-team-members {
+      width: auto;
+      display: flex;
+      gap: 20px;
+      justify-content: space-between;
+      margin-top: 40px;
+      padding: 0 100px;
+    }
+
+    .about-team-img-section {
+      width: 100%;
+      padding: 0 100px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .about-team-left-part img {
+      width: 80%;
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    .about-team-right-part {
+      color: var(--text-color);
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 28px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    @media (max-width: 1024px) {
+      .about-team-paragraph,
+      .about-team-img-section,
+      .about-team-members {
+        padding: 0 50px;
+      }
+
+      .about-team-left-part img {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .about-team-section {
+        padding: 30px 16px;
+      }
+
+      .about-team-title {
+        width: calc(100% - 32px);
+        font-size: 22px;
+        line-height: 30px;
+        margin-top: 14px;
+      }
+
+      .about-team-members {
+        flex-direction: column;
+        margin-top: 20px;
+        padding: 0 16px;
+      }
+
+      .about-team-paragraph,
+      .about-team-img-section {
+        padding: 0 16px;
+      }
+
+      .about-team-img-section {
+        grid-template-columns: 1fr;
+      }
+
+      .about-team-left-part img {
+        width: 100%;
+      }
+
+      .about-team-right-part {
+        margin-top: 10px;
+        margin-bottom: 10px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .about-team-title {
+        font-size: 18px;
+        line-height: 24px;
+      }
+
+      .about-team-paragraph,
+      .about-team-right-part {
+        font-size: 16px;
+        line-height: 24px;
+      }
+
+      .about-team-left-part img {
+        width: 100%;
+      }
+    }

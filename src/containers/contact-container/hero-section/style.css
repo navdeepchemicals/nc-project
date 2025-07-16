@@ -1,0 +1,44 @@
+.contact-hero-section {
+  background-color: var(--background-color);
+  padding: 60px 100px 40px 100px;
+  padding-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-hero-section-header {
+  margin: 20px 0;
+  color: var(--text-color);
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 50px;
+}
+
+.contact-hero-section-content {
+  width: 775px;
+  color: #41444b;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+@media (max-width: 768px) {
+  .contact-hero-section {
+    padding: 40px 16px;
+  }
+
+  .contact-hero-section-header {
+    font-size: 22px;
+    line-height: 30px;
+    letter-spacing: -0.527px;
+    margin: 14px 0;
+  }
+
+  .contact-hero-section-content {
+    color: #41444b;
+    width: 300px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+  }
+}

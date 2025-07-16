@@ -1,0 +1,324 @@
+.home-history-section {
+  padding: 60px 100px 0 100px;
+  background-color: var(--background-color);
+}
+
+.home-history-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-history-body-arrow-icon {
+  stroke: var(--blue-color);
+}
+
+.home-history-body-top {
+  width: 100%;
+  height: 345px;
+  display: flex;
+}
+
+.home-history-body-top-one {
+  width: 33%;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-history-body-top-one-title {
+  width: 426px;
+  color: var(--text-color);
+  margin-top: 20px;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 50px;
+}
+
+.home-history-body-top-two {
+  background-color: white;
+  width: 33%;
+  display: flex;
+  flex-direction: column;
+  padding-left: 44px;
+  padding-top: 69px;
+}
+
+.home-history-body-top-two-title {
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 38px;
+}
+
+.home-history-body-top-two-content {
+  width: 275px;
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--grey-color);
+}
+
+.home-history-body-top-two-readmore {
+  margin-top: 57px;
+  width: fit-content;
+  cursor: pointer;
+  color: var(--blue-color);
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.home-history-body-top-two-readmore-text {
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 22px;
+  letter-spacing: 3px;
+}
+
+.home-history-body-top-three {
+  background-color: var(--text-color);
+  width: 34%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.home-history-body-top-three-image {
+  background-color: var(--dark-grey);
+  height: 236px;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-history-body-top-three-label {
+  height: calc(100% - 236px);
+  color: white;
+  background-color: var(--blue-color);
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 44px;
+}
+
+.home-history-body-top-three-label-span {
+  width: 243px;
+}
+
+.home-history-body-top-three-label-div {
+  display: flex;
+  height: 50%;
+  cursor: pointer;
+  align-items: flex-end;
+}
+
+.home-history-body-top-three-label-div-icon {
+  stroke: var(--yellow-color);
+}
+
+.home-history-body-bottom {
+  width: 100%;
+  height: 277px;
+  display: flex;
+}
+
+.home-history-body-bottom-one {
+  background-color: white;
+  width: 33%;
+  padding-left: 44px;
+  padding-top: 31px;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+.home-history-body-bottom-one-title {
+  color: var(--text-color);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 38px;
+}
+
+.home-history-body-bottom-one-content {
+  width: 86%;
+  color: var(--text-color);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  margin-top: 9px;
+}
+
+.home-history-body-bottom-one-readmore {
+  margin-top: 26px;
+  width: fit-content;
+  cursor: pointer;
+  color: var(--blue-color);
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.home-history-body-bottom-one-readmore-text {
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 22px;
+  letter-spacing: 3px;
+}
+
+.home-history-body-bottom-two {
+  width: 67%;
+  background: linear-gradient(90deg, #fffbe2 0%, #fffbe2 34.1%, #fff3aa 100%);
+  padding: 0 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home-history-body-bottom-two-record {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-history-body-bottom-two-record-count {
+  color: var(--text-color);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 58px;
+}
+
+.home-history-body-bottom-two-record-title {
+  color: var(--text-color);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+@media (max-width: 768px) {
+  .home-history-section {
+    padding: 0px 16px;
+  }
+
+  .home-history-body-top {
+    height: auto;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .home-history-body-top-one {
+    width: 100%;
+    align-items: center;
+  }
+
+  .home-history-body-top-one-title {
+    width: 100%;
+    text-align: center;
+    font-size: 22px;
+    line-height: 30px;
+    margin-top: 14px;
+  }
+
+  .home-history-body-top-two {
+    margin-top: 28px;
+    width: 100%;
+    padding: 24px 20px;
+  }
+
+  .home-history-body-top-two-title {
+    font-size: 20px;
+    line-height: 23px;
+  }
+
+  .home-history-body-top-two-content {
+    margin-top: 14px;
+    width: 275px;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .home-history-body-top-two-readmore {
+    margin-top: 24px;
+    gap: 10px;
+  }
+
+  .home-history-body-top-two-readmore-text {
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 22px;
+    letter-spacing: 3px;
+  }
+
+  .home-history-body-top-three {
+    width: 100%;
+  }
+
+  .home-history-body-top-three-label {
+    height: 94px;
+    padding: 24px 20px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 23px;
+  }
+
+  .home-history-body-top-three-label-div {
+    place-self: flex-start;
+  }
+
+  .home-history-body-bottom {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .home-history-body-bottom-one {
+    width: 100%;
+    padding: 24px 20px;
+  }
+
+  .home-history-body-bottom-one-title {
+    font-size: 20px;
+    line-height: 23px;
+  }
+
+  .home-history-body-bottom-one-content {
+    margin-top: 12px;
+    /* width: 266px; */
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .home-history-body-bottom-one-readmore {
+    margin-top: 24px;
+    gap: 10px;
+  }
+
+  .home-history-body-bottom-one-readmore-text {
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 22px;
+    letter-spacing: 3px;
+  }
+
+  .home-history-body-bottom-two {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 24px 20px;
+    row-gap: 12px;
+    column-gap: 72px;
+    justify-items: center;
+  }
+
+  .home-history-body-bottom-two-record {
+    width: 100px;
+    gap: 0;
+  }
+
+  .home-history-body-bottom-two-record-count {
+    font-size: 32px;
+    line-height: 58px;
+  }
+
+  .home-history-body-bottom-two-record-title {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18px;
+  }
+}

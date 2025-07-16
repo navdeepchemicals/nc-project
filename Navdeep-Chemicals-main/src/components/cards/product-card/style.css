@@ -1,0 +1,122 @@
+.product-card {
+  height: 368px;
+  background-color: white;
+  border-radius: 4px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: 0.2s ease-in-out;
+}
+
+.product-card-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card-label {
+  width: 243px;
+  margin-top: 8px;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 32px;
+  letter-spacing: -0.5px;
+  transition: 0.2s ease-in-out;
+  text-transform: uppercase;
+}
+
+.product-card-description {
+  width: 275px;
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--text-color);
+  transition: 0.2s ease-in-out;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.product-card-more {
+  width: fit-content;
+  cursor: pointer;
+  margin-top: 16px;
+  color: var(--blue-color);
+}
+
+.product-card-more-text {
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 22px;
+  letter-spacing: 3px;
+  display: flex;
+  align-items: center;
+  gap: 34px;
+}
+
+.product-card-more-text:hover .product-card-more-icon path {
+  stroke: #ffffff;
+}
+
+.product-card-more:hover > .product-card-more-text {
+  color: white;
+  text-decoration-line: underline;
+  text-underline-offset: 2px;
+}
+
+.product-card-more:hover > .product-card-more-icon {
+  stroke: white;
+}
+
+.product-card-more-icon {
+  stroke: var(--blue-color);
+  transition: 0.2s ease-in-out;
+}
+
+.product-card-more:hover > .product-card-more-icon {
+  stroke: white;
+}
+
+.product-card:hover {
+  background-color: var(--blue-color);
+}
+
+.product-card:hover .product-card-label {
+  color: white;
+}
+
+.product-card:hover .product-card-description {
+  color: white;
+}
+
+.product-card:hover .product-card-more {
+  color: var(--yellow-color);
+}
+
+.product-card:hover .product-card-more-icon {
+  stroke: var(--yellow-color);
+}
+
+@media (max-width: 768px) {
+  .product-card {
+    width: calc(100vw - 32px);
+    height: 292px;
+    padding: 24px 20px;
+  }
+
+  .product-card-label {
+    width: 265px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    margin-top: 20px;
+  }
+
+  .product-card-description {
+    width: 100%;
+    font-size: 16px;
+    line-height: 20px;
+    /* margin-top: 8px; */
+  }
+}

@@ -1,0 +1,116 @@
+.product-details-question-section {
+  background-image: url(../../../public/images/contact_us_bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 60px 102px;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-details-question-label {
+  color: var(--yellow-color);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: 4px;
+}
+
+.product-details-question-title {
+  /* width: 547px; */
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 50px;
+  margin-top: 20px;
+  color: white;
+}
+
+.product-details-question-list {
+  margin-top: 40px;
+}
+
+.product-details-question-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-details-question-box-value {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 30px;
+  cursor: pointer;
+}
+
+.product-details-question-box-value:focus {
+  outline: none;
+  background-color: transparent;
+}
+
+.product-details-question-box-divider {
+  width: 757px;
+  height: 1px;
+  opacity: 0.2;
+  background: #E7E7E7;
+  margin: 27px 0;
+}
+
+.product-details-question-box-answer {
+  width: 750px;
+  color: white;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  display: none;
+  animation: question-animation 0.4s;
+  margin-bottom: 20px;
+}
+
+.product-details-question-box-answer.open {
+  display: block;
+}
+
+@keyframes question-animation {
+  0% {
+    margin-top: -50px;
+  }
+
+  100% {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .product-details-question-section {
+    padding: 24px 16px;
+  }
+
+  .product-details-question-title {
+    width: auto;
+    margin-top: 14px;
+    font-size: 22px;
+    line-height: 30px;
+  }
+
+  .product-details-question-list {
+    margin-top: 20px;
+  }
+
+  .product-details-question-box-value {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 22px;
+  }
+
+  .product-details-question-box-divider {
+    width: 100%;
+    margin: 16px 0;
+  }
+
+  .product-details-question-box-answer {
+    width: auto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    margin-bottom: 14px;
+  }
+}

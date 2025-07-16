@@ -1,0 +1,201 @@
+/* ROOT SECTION */
+.about-testimonial-section {
+  width: 100%;
+  background: linear-gradient(90deg, #fffbe2 0%, #fffbe2 34.1%, #fff3aa 100%);
+  padding: 60px 100px;
+}
+
+/* TESTIMONIAL BLOCK */
+.about-testimonial-one {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-testimonial-title {
+  color: var(--blue-color);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-align: center;
+}
+
+.about-testimonial-one-subtitle {
+  color: var(--text-color);
+  margin-top: 20px;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 50px;
+}
+
+/* MESSAGE SECTION */
+.about-testimonial-one-messages {
+  margin-top: 40px;
+  display: flex;
+  gap: 100px;
+}
+
+.about-testimonial-one-messages-left {
+  place-self: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.about-testimonial-one-messages-left-message {
+  width: 550px;
+  color: var(--text-color);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+  text-align: justify;
+}
+
+.about-testimonial-one-messages-left-author {
+  color: var(--text-color);
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 30px;
+  margin-top: 32px;
+  margin-bottom: 3px;
+}
+
+.about-testimonial-one-messages-left-role {
+  color: var(--text-color);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+/* IMAGE + ARROWS */
+.about-testimonial-one-messages-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-testimonial-one-messages-right-arrows {
+  margin-top: 40px;
+  place-self: flex-end;
+  display: flex;
+  align-items: center;
+}
+
+.about-testimonial-one-messages-right-arrows-previous,
+.about-testimonial-one-messages-right-arrows-next {
+  background: transparent;
+  border: none;
+  outline: none;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.about-testimonial-one-messages-right-arrows-previous {
+  transform: rotate(-180deg);
+}
+
+.about-testimonial-one-messages-right-arrows-next {
+  margin-left: 38px;
+}
+
+/* CLIENT LOGO SECTION */
+.about-testimonial-two {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  margin-top: 40px;
+}
+
+.about-testimonial-two-content {
+  color: var(--text-color);
+  text-align: center;
+  margin-top: 20px;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 50px;
+  letter-spacing: -1px;
+}
+
+/* ✅ DESKTOP: 5 columns */
+.about-testimonial-two-clients {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  margin-top: 40px;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+/* LOGO BOX */
+.about-testimonial-two-clients-client {
+  width: 100%;
+  /* height: 128px; */
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  box-sizing: border-box;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* LOGO IMAGE */
+.about-testimonial-two-clients-client img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* 🔁 RESPONSIVE STYLES */
+@media (max-width: 1024px) {
+  .about-testimonial-two-clients {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-testimonial-section {
+    padding: 40px 16px;
+    text-align: center;
+  }
+
+  .about-testimonial-one-subtitle {
+    font-size: 22px;
+    line-height: 30px;
+    margin-top: 14px;
+  }
+
+  .about-testimonial-one-messages {
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 14px;
+  }
+
+  .about-testimonial-one-messages-left-message {
+    width: 100%;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .about-testimonial-one-messages-left-author,
+  .about-testimonial-one-messages-left-role,
+  .about-testimonial-one-messages-right {
+    display: none;
+  }
+
+  .about-testimonial-two-content {
+    font-size: 22px;
+    line-height: 30px;
+    margin-top: 14px;
+  }
+
+  .about-testimonial-two-clients {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .about-testimonial-two-clients-client {
+    height: 90px;
+  }
+}
