@@ -91,24 +91,26 @@
         padding: 0 16px;
       }
 
-      .about-team-paragraph,
-      .about-team-img-section {
-        padding: 0 16px;
-      }
-
-      .about-team-img-section {
-        grid-template-columns: 1fr;
-      }
-
-      .about-team-left-part img {
-        width: 100%;
-      }
-
-      .about-team-right-part {
-        margin-top: 10px;
-        margin-bottom: 10px;
-      }
-    }
+      .about-team-paragraph {
+    padding: 0px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+ 
+  .about-team-img-section {
+    grid-template-columns: repeat(1, 1fr);
+    padding: 0px;
+  }
+ 
+  .about-team-right-part {
+    font-size: 14px;
+    line-height: 20px;
+  }
+ 
+  .about-team-left-part img {
+    height: 400px;
+    object-fit: contain;
+  }}
 
     @media (max-width: 480px) {
       .about-team-title {
